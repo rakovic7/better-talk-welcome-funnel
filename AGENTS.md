@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+- Page sections live in `src/components/site/`; route files only compose them. Why: the sales page is long and sections are reused across routes.
+- Email sign-ups go through the `requestAccess` server function (`src/lib/access.functions.ts`), which stores the row before notifying the owner. Why: a sign-up must never be lost if the notification fails.
