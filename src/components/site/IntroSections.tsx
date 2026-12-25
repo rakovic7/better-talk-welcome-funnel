@@ -2,8 +2,8 @@ import { Compass, Dumbbell, Flame, Heart, MessagesSquare, Shield, X } from "luci
 
 import heroAsset from "@/assets/hero.jpg.asset.json";
 
-import { AccessForm } from "./AccessForm";
-import { CheckItem, CtaLink, Eyebrow, Heading, Logo, Marker, Prose, Scribble, Section } from "./ui";
+import { AccessButton, AccessPopup } from "./AccessPopup";
+import { CheckItem, Eyebrow, Heading, Logo, Marker, Prose, Scribble, Section } from "./ui";
 
 export function TopBar() {
   return (
@@ -32,12 +32,14 @@ export function Header() {
           <a href="#faq" className="hidden transition-colors hover:text-foreground md:inline">
             FAQ
           </a>
-          <a
-            href="#access"
-            className="rounded-xl bg-cta px-4 py-2.5 text-sm font-bold text-cta-foreground shadow-cta transition-transform active:translate-y-[2px]"
-          >
-            Get access
-          </a>
+          <AccessPopup>
+            <button
+              type="button"
+              className="cursor-pointer rounded-xl bg-cta px-4 py-2.5 text-sm font-bold text-cta-foreground shadow-cta transition-transform active:translate-y-[2px]"
+            >
+              Get access
+            </button>
+          </AccessPopup>
         </nav>
       </div>
     </header>
@@ -57,7 +59,7 @@ export function Hero() {
           become the man you know you're capable of becoming.
         </p>
         <div className="mt-9">
-          <CtaLink />
+          <AccessButton />
         </div>
       </div>
 
@@ -193,7 +195,7 @@ export function Introducing() {
           <p className="mt-5 font-serif text-2xl leading-snug text-foreground italic sm:text-[1.7rem]">
             A practical approach to becoming a more capable, confident, and purposeful man.
           </p>
-          <AccessForm source="introducing" className="mt-7" />
+          <AccessButton className="mt-7 w-full" />
         </div>
       </div>
     </Section>

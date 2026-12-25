@@ -1,7 +1,6 @@
-import { ArrowRight, Check, X } from "lucide-react";
+import { Check, X } from "lucide-react";
 import type { ReactNode } from "react";
 
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 export function Logo({ className }: { className?: string }) {
@@ -115,13 +114,3 @@ export function XItem({ children }: { children: ReactNode }) {
   );
 }
 
-export function CtaLink({ className }: { className?: string }) {
-  return (
-    <Button asChild variant="cta" size="cta" className={cn("whitespace-normal", className)}>
-      <a href="#access">
-        GET ACCESS TO BEYOND SELF
-        <ArrowRight />
-      </a>
-    </Button>
-  );
-}

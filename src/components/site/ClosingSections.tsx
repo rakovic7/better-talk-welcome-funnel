@@ -1,7 +1,7 @@
 import afterAsset from "@/assets/after.jpg.asset.json";
 import beforeAsset from "@/assets/before.jpg.asset.json";
 
-import { AccessForm } from "./AccessForm";
+import { AccessButton } from "./AccessPopup";
 import { CheckItem, Eyebrow, Heading, Logo, Marker, Prose, Scribble, Section, XItem } from "./ui";
 
 const community = [
@@ -331,7 +331,7 @@ export function Offer() {
           <p className="text-lg font-semibold text-foreground">
             Enter your email below and take the first step.
           </p>
-          <AccessForm source="become-more" className="mt-5" />
+          <AccessButton className="mt-5 w-full" />
         </div>
       </div>
     </Section>
@@ -437,7 +437,7 @@ export function FinalCta() {
           <p className="mt-8 text-sm font-bold tracking-[0.18em] text-ink-foreground">
             BEYOND SELF — BECOME MORE. LIVE FOR MORE.
           </p>
-          <AccessForm source="final" tone="ink" className="mt-5 max-w-md" />
+          <AccessButton tone="ink" className="mt-5 w-full max-w-md" />
         </div>
       </div>
     </section>

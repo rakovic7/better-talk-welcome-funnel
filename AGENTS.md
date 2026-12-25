@@ -31,4 +31,4 @@ use the editor.
 
 ## Project structure
 - Page sections live in `src/components/site/`; route files only compose them. Why: the sales page is long and sections are reused across routes.
-- Email sign-ups go through the `requestAccess` server function (`src/lib/access.functions.ts`), which stores the row before notifying the owner. Why: a sign-up must never be lost if the notification fails.
+- Every call-to-action button opens the one popup in `src/components/site/AccessPopup.tsx`, which holds the embedded sign-up form; the site collects no emails itself. Why: the owner's external form is the single place sign-ups go.
