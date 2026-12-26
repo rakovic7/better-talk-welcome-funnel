@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 
 import { Logo } from "./ui";
 
-const KIT_FORM_UID = "73dc95821d";
+const KIT_FORM_UID = "cf3267fc5c";
 const KIT_FORM_SRC = `https://beyondself1.kit.com/${KIT_FORM_UID}/index.js`;
 
 /** The owner's Kit sign-up form. Kit's script draws the form right where its script tag sits. */
