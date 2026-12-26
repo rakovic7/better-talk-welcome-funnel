@@ -1,6 +1,6 @@
 import { Compass, Dumbbell, Flame, Heart, MessagesSquare, Shield, X } from "lucide-react";
 
-import heroAsset from "@/assets/hero-collage.jpg.asset.json";
+import heroImg from "@/assets/hero-collage.jpg";
 
 import { AccessButton, AccessPopup } from "./AccessPopup";
 import { CheckItem, Eyebrow, Heading, Logo, Marker, Prose, Scribble, Section } from "./ui";
@@ -77,7 +77,7 @@ export function Hero() {
           <Compass className="size-6" />
         </span>
         <img
-          src={heroAsset.url}
+          src={heroImg}
           alt="More than self-improvement: discipline, character, connection, purpose"
           width={1672}
           height={941}
