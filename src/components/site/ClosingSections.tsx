@@ -1,5 +1,5 @@
-import afterAsset from "@/assets/after.jpg.asset.json";
-import beforeAsset from "@/assets/before.jpg.asset.json";
+import afterImg from "@/assets/after.jpg";
+import beforeImg from "@/assets/before.jpg";
 
 import { AccessButton } from "./AccessPopup";
 import { CheckItem, Eyebrow, Heading, Logo, Marker, Prose, Scribble, Section, XItem } from "./ui";
