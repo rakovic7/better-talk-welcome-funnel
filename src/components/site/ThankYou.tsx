@@ -15,7 +15,7 @@ const features = [
   { name: "Deeper educational resources", free: false },
 ];
 
-const membershipLinks = { Free: "https://whop.com", Plus: "https://whop.com/paid" };
+const membershipLinks = { Free: "https://whop.com/beyondselfme/free-access-to-community-11", Plus: "https://whop.com/beyondselfme/beyond-self-plus/" };
 
 function FeatureMark({ included, plan }: { included: boolean; plan: "Free" | "Plus" }) {
   return included ? (
