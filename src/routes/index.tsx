@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import {
+  Bonuses,
   Different,
   Faq,
   FinalCta,
@@ -49,6 +50,7 @@ function Index() {
         <Roadmap />
         <WhoFor />
         <TwoChoices />
+        <Bonuses />
         <Offer />
         <Faq />
         <FinalCta />

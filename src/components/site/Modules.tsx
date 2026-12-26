@@ -1,5 +1,7 @@
 import { Compass, Dumbbell, Flame, Heart, MessagesSquare, Shield, type LucideIcon } from "lucide-react";
 
+import coursesAsset from "@/assets/courses.jpg.asset.json";
+
 import { CheckItem, Eyebrow, Heading, Marker, Prose, Scribble, Section } from "./ui";
 
 type Line = string | { bold: string };
@@ -197,6 +199,15 @@ export function Modules() {
           Here's what's inside <Scribble>Beyond Self</Scribble>
         </Heading>
       </div>
+
+      <img
+        src={coursesAsset.url}
+        alt="The six Beyond Self courses: Iron Discipline, Built Different, The Mission, Magnetic, First Move and Unshaken"
+        width={1672}
+        height={941}
+        loading="lazy"
+        className="mx-auto mt-12 aspect-[1672/941] w-full max-w-5xl rounded-3xl border border-border object-cover shadow-card"
+      />
 
       <div className="mt-14 space-y-6">
         {modules.map((m) => (

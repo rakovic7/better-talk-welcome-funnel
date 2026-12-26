@@ -309,6 +309,50 @@ export function TwoChoices() {
   );
 }
 
+const bonuses = [
+  {
+    name: "The Beyond Self community",
+    text: "Connect with other men who want more out of life, ask questions, and take part in the discussions.",
+  },
+  {
+    name: "The learning roadmap",
+    text: "A clear direction for the work ahead, built around the six areas, so your development doesn't have to be a guessing game.",
+  },
+  {
+    name: "Resources and educational material",
+    text: "Useful resources you can explore at your own pace, whenever you're ready.",
+  },
+];
+
+export function Bonuses() {
+  return (
+    <Section>
+      <div className="mx-auto max-w-3xl text-center">
+        <Eyebrow>BONUSES</Eyebrow>
+        <Heading className="mt-4">
+          Join Beyond Self and you <Scribble>also get</Scribble>...
+        </Heading>
+      </div>
+
+      <ol className="mx-auto mt-12 grid max-w-5xl gap-4 md:grid-cols-3">
+        {bonuses.map((b, i) => (
+          <li key={b.name} className="rounded-3xl border border-highlight/70 bg-surface p-6 sm:p-7">
+            <p className="inline-block rounded-full bg-cta px-3 py-1 text-xs font-bold tracking-widest text-cta-foreground">
+              BONUS #{i + 1}
+            </p>
+            <h3 className="mt-4 font-serif text-2xl leading-snug text-foreground">{b.name}</h3>
+            <p className="mt-3 leading-relaxed text-muted-foreground">{b.text}</p>
+          </li>
+        ))}
+      </ol>
+
+      <div className="mt-10 text-center">
+        <AccessButton />
+      </div>
+    </Section>
+  );
+}
+
 export function Offer() {
   return (
     <Section className="pb-10 sm:pb-12">
