@@ -2,7 +2,6 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check, MailCheck, Minus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { Spark } from "./decor";
 
 const features = [
   { name: "Community access", free: true },
@@ -61,7 +60,9 @@ export function ThankYouPage() {
         <div className="mx-auto flex min-h-20 max-w-6xl items-center justify-between px-5 sm:px-8">
           <Link to="/" className="flex items-baseline gap-1 text-lg font-bold tracking-tight">
             BEYOND <span className="font-serif text-2xl font-normal italic">SELF</span>
-            <Spark className="ml-1 text-xl text-primary" />
+            <span aria-hidden="true" className="ml-1 text-xl text-primary">
+              ✱
+            </span>
           </Link>
           <span className="hidden text-sm text-muted-foreground sm:block">
             Become more. Live for more.
