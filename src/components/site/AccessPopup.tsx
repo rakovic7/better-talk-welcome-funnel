@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import type { ReactElement } from "react";
+import { useEffect, useRef, useState, type ReactElement } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
@@ -7,14 +7,45 @@ import { cn } from "@/lib/utils";
 
 import { Logo } from "./ui";
 
-/** The embedded sign-up form shown inside every popup. Replace the slot below with the owner's embed. */
+const KIT_FORM_UID = "73dc95821d";
+const KIT_FORM_SRC = `https://beyondself1.kit.com/${KIT_FORM_UID}/index.js`;
+
+/** The owner's Kit sign-up form. Kit's script draws the form right where its script tag sits. */
 function EmbeddedForm() {
+  const slot = useRef<HTMLDivElement>(null);
+  const [loaded, setLoaded] = useState(false);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    const el = slot.current;
+    if (!el) return;
+
+    const observer = new MutationObserver(() => {
+      if (el.querySelector("form")) setLoaded(true);
+    });
+    observer.observe(el, { childList: true, subtree: true });
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.dataset["uid"] = KIT_FORM_UID;
+    script.src = KIT_FORM_SRC;
+    script.onerror = () => setFailed(true);
+    el.appendChild(script);
+
+    return () => {
+      observer.disconnect();
+      el.replaceChildren();
+    };
+  }, []);
+
   return (
-    <div
-      data-testid="embedded-form-slot"
-      className="grid min-h-64 place-items-center rounded-2xl border border-dashed border-border bg-surface p-6 text-center text-sm text-muted-foreground"
-    >
-      Your form will appear here.
+    <div className="min-h-64">
+      {!loaded && (
+        <p role="status" className="py-24 text-center text-sm text-muted-foreground">
+          {failed ? "The form could not load. Please refresh the page and try again." : "Loading the form…"}
+        </p>
+      )}
+      <div ref={slot} data-testid="embedded-form-slot" />
     </div>
   );
 }
