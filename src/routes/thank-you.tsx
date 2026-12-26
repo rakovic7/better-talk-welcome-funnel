@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ThankYouPage } from "@/components/landing/ThankYou";
+import { ThankYouPage } from "@/components/site/ThankYou";
 
 const title = "Welcome to Beyond Self — Choose Your Membership";
 const description =
