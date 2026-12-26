@@ -247,7 +247,7 @@ export function TwoChoices() {
         <div className="relative mx-auto h-[26rem] w-full max-w-md sm:h-[32rem] lg:sticky lg:top-28">
           <figure className="absolute top-0 left-0 w-[58%] -rotate-6 rounded-sm bg-card p-3 pb-12 shadow-card">
             <img
-              src={beforeAsset.url}
+              src={beforeImg}   // was src={beforeAsset.url}
               alt="A man slouched on a couch at night, scrolling on his phone"
               width={1152}
               height={1440}
@@ -257,7 +257,7 @@ export function TwoChoices() {
           </figure>
           <figure className="absolute right-0 bottom-0 w-[58%] rotate-3 rounded-sm bg-card p-3 pb-12 shadow-card">
             <img
-              src={afterAsset.url}
+              src={afterImg}    // was src={afterAsset.url}
               alt="The same man laughing with friends outdoors at sunset"
               width={1152}
               height={1440}
