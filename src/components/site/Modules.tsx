@@ -1,7 +1,6 @@
 import { Compass, Dumbbell, Flame, Heart, MessagesSquare, Shield, type LucideIcon } from "lucide-react";
 
-import coursesAsset from "@/assets/courses.jpg.asset.json";
-
+import coursesImg from "@/assets/courses.jpg";
 import { CheckItem, Eyebrow, Heading, Marker, Prose, Scribble, Section } from "./ui";
 
 type Line = string | { bold: string };
@@ -201,7 +200,7 @@ export function Modules() {
       </div>
 
       <img
-        src={coursesAsset.url}
+        src={coursesImg}
         alt="The six Beyond Self courses: Iron Discipline, Built Different, The Mission, Magnetic, First Move and Unshaken"
         width={1672}
         height={941}
