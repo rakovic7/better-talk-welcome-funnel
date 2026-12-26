@@ -103,13 +103,13 @@ export function Letter() {
         <div className="rounded-2xl border border-highlight/70 bg-surface p-6">
           <h2 className="text-lg font-bold text-foreground">Do you struggle with basic discipline?</h2>
           <p className="mt-2 leading-relaxed text-muted-foreground">
-            Do you wake up every day knowing there's more you should be doing, but somehow end up wasting
+            Do you wake up every day knowing you should be doing more, but somehow end up wasting
             hours on things that don't move your life forward?
           </p>
         </div>
         <div className="rounded-2xl border border-highlight/70 bg-surface p-6">
           <p className="leading-relaxed text-muted-foreground">
-            Do you feel stuck in your life, unsure of what you're working toward, and frustrated because you
+            Do you feel stuck in your life, unsure of what you're working toward and lack direction, and frustrated because you
             know you're capable of more?
           </p>
         </div>
@@ -129,29 +129,30 @@ export function Letter() {
 
       <Prose className="mx-auto mt-12 max-w-2xl">
         <p className="font-serif text-2xl text-foreground italic">But here's the problem...</p>
-        <p>You already know that you should be doing these things.</p>
-        <p>You've watched the videos. You've saved the posts. You've read the advice.</p>
-        <p>You get motivated, make a plan, and tell yourself that this time things are going to be different.</p>
-        <p>And then a few days pass.</p>
+        <p>You want to improve your life. You want to become more disciplined, confident, capable, and fulfilled. But wanting more and actually making it happen are two very different things.</p>
+        <p>Maybe you've tried following self-improvement advice. Maybe you've started working on yourself, only to feel overwhelmed by conflicting information, unsure where to focus, or struggling to stay consistent.</p>
+        <p>You set new goals, make ambitious plans, and tell yourself that things are finally going to change.</p>
+        <p>But then a few days pass.</p>
         <p>
-          You fall back into the same habits. You start procrastinating again. You lose momentum. You make
-          excuses.
+          You fall back into old habits. You start procrastinating again. You lose momentum, get distracted, and find yourself putting off the very things that could move your life forward.
         </p>
         <p className="text-xl leading-snug">
           <strong>
             <Marker>
-              And before you know it, another month has gone by without anything really changing.
+              And before you know it, another month has gone by, and you're still wondering why your life doesn't look any different.
             </Marker>
           </strong>
         </p>
-        <p>How long are you going to keep repeating the same cycle?</p>
+        <p>But here's something you might be overlooking: you can't expect to build a different life while staying surrounded by the same influences, routines, and environments that keep you where you are.</p>
         <p>
-          You weren't meant to spend your life feeling stuck, wasting your potential, and wondering what
-          could have been.
+          Your environment matters. The people you surround yourself with matter. Having others who share your ambitions, encourage your progress, challenge your excuses, and hold themselves to higher standards can make a tremendous difference.
         </p>
-        <p>You want more out of life.</p>
+        <p>
+          That's why having the right community matters. A place where you can connect with like-minded men, learn alongside people working toward similar goals, exchange experiences, share your progress, and hold each other accountable.
+        </p>
+        <p>You don't have to figure everything out alone. You just need the right knowledge, the right environment, and the willingness to put what you learn into action.</p>
         <p className="font-serif text-2xl text-foreground italic">
-          And it's time to start doing something about it.
+          It's time to surround yourself with people who want more out of life — and start building that life together.
         </p>
       </Prose>
     </Section>
