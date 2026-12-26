@@ -47,6 +47,10 @@
   --color-ink: var(--ink);
   --color-ink-foreground: var(--ink-foreground);
   --color-ink-muted: var(--ink-muted);
+  --color-free-plan: var(--free-plan);
+  --color-free-plan-surface: var(--free-plan-surface);
+  --color-free-plan-foreground: var(--free-plan-foreground);
+  --shadow-soft: 0 1px 2px oklch(0.3 0.06 20 / 0.04), 0 12px 32px -12px oklch(0.3 0.06 20 / 0.18);
   --shadow-card: 0 1px 2px oklch(20% 0.01 20 / 0.04), 0 18px 40px -18px oklch(20% 0.01 20 / 0.18);
   --shadow-cta: 0 3px 0 0 var(--cta-shade), 0 14px 24px -10px color-mix(in oklab, var(--cta) 55%, transparent);
   --radius-sm: calc(var(--radius) - 4px);
@@ -124,6 +128,9 @@
   --ink: oklch(0.45 0.19 27);
   --ink-foreground: oklch(1 0 0);
   --ink-muted: oklch(0.9 0.04 20);
+  --free-plan: oklch(0.46 0.17 255);
+  --free-plan-surface: oklch(0.97 0.012 255);
+  --free-plan-foreground: oklch(1 0 0);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
